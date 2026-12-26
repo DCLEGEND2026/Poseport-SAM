@@ -7,7 +7,7 @@ Run the notebook and you get a link to a temporary website: upload a video there
 
 1. Open the notebook with the button above.
 2. Choose **Runtime > Change runtime type > T4 GPU**, then save.
-3. Press play. It prints a link like `https://something.trycloudflare.com/?key=...`.
+3. Press play. It waits until your website is running, then prints a link like `https://something.trycloudflare.com/?key=...`.
 4. Open the link, drop your video, click **Make the Poseport file**, and save the file it gives you.
 5. In Blender, open **Poseport > Anim > Animation from SAM** and pick that file.
 
